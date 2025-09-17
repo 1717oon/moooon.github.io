@@ -1,0 +1,4298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a901cbd4da31a5a7c9e69f22e2d66eed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a901cbd4da31a5a7c9e69f22e2d66eed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a901cbd4da31a5a7c9e69f22e2d66eed = L.map(
+                "map_a901cbd4da31a5a7c9e69f22e2d66eed",
+                {
+                    center: [36.588033, 128.190167],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_754c11b6410000e1ef6e91f5932ef11c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_754c11b6410000e1ef6e91f5932ef11c.addTo(map_a901cbd4da31a5a7c9e69f22e2d66eed);
+        
+    
+            var marker_cluster_7af06d4f430ba4a103f66346bedd2faa = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_09709690e2e3a63ceb03c511a2073212 = L.marker(
+                [37.7557014, 128.8986785],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_46aba6f3e55d8822e0fc3c1468f2a61f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_09709690e2e3a63ceb03c511a2073212.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 강릉
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_09709690e2e3a63ceb03c511a2073212.setIcon(icon_46aba6f3e55d8822e0fc3c1468f2a61f);
+            
+    
+            var marker_482f41fa057e1203b7193dbcaa37a6e2 = L.marker(
+                [37.5356993, 127.095765],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_feaf3ef8feec8e4f600feeede1781492 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_482f41fa057e1203b7193dbcaa37a6e2.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 강변
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_482f41fa057e1203b7193dbcaa37a6e2.setIcon(icon_feaf3ef8feec8e4f600feeede1781492);
+            
+    
+            var marker_87e90421dbab5e9cf81c0ef4ece04ecf = L.marker(
+                [34.8910652, 128.6165886],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_63eae643c77fbe62ca8ca55ad79105c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_87e90421dbab5e9cf81c0ef4ece04ecf.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 거제
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_87e90421dbab5e9cf81c0ef4ece04ecf.setIcon(icon_63eae643c77fbe62ca8ca55ad79105c2);
+            
+    
+            var marker_6ecbc07050f4942629e515f31b102abe = L.marker(
+                [37.4075782, 127.25846],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_54d06be4cdf64beb1224a97cec6cddcb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_6ecbc07050f4942629e515f31b102abe.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 경기광주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6ecbc07050f4942629e515f31b102abe.setIcon(icon_54d06be4cdf64beb1224a97cec6cddcb);
+            
+    
+            var marker_13cb482b04ace50614b86901dd5f46b4 = L.marker(
+                [35.8330574, 128.7367097],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_bd676fb5609b6d265bab6c78ffaf20de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_13cb482b04ace50614b86901dd5f46b4.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 경산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_13cb482b04ace50614b86901dd5f46b4.setIcon(icon_bd676fb5609b6d265bab6c78ffaf20de);
+            
+    
+            var marker_2a3c20b9e3fcb1b1ea6083d124fa47eb = L.marker(
+                [35.1469083, 126.9146694],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8f12b1514761646f34cbe069cbb391e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2a3c20b9e3fcb1b1ea6083d124fa47eb.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 광주금남로
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2a3c20b9e3fcb1b1ea6083d124fa47eb.setIcon(icon_8f12b1514761646f34cbe069cbb391e4);
+            
+    
+            var marker_9edcef68c721565da1bb67b632dbd350 = L.marker(
+                [35.1542404, 126.851018],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_fbb79c2b303ae454effdd9345db49144 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9edcef68c721565da1bb67b632dbd350.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 광주상무
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9edcef68c721565da1bb67b632dbd350.setIcon(icon_fbb79c2b303ae454effdd9345db49144);
+            
+    
+            var marker_4805851cfdabb4473e66228d5630da37 = L.marker(
+                [35.1607742, 126.8812105],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_7f7e4c39b58932606e0b87e4656184c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4805851cfdabb4473e66228d5630da37.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 광주터미널(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4805851cfdabb4473e66228d5630da37.setIcon(icon_7f7e4c39b58932606e0b87e4656184c8);
+            
+    
+            var marker_0a224baf42fba85bd524ac6a2dac3716 = L.marker(
+                [37.5011244, 126.882814],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_75758ca9e9341daef31738bb0c8cb4ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0a224baf42fba85bd524ac6a2dac3716.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 구로
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0a224baf42fba85bd524ac6a2dac3716.setIcon(icon_75758ca9e9341daef31738bb0c8cb4ab);
+            
+    
+            var marker_20b753dca2fe5b6bd944650a827e7deb = L.marker(
+                [37.2806042, 127.1175576],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3a46122c6adb2c02241c6830446b1dd6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_20b753dca2fe5b6bd944650a827e7deb.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 기흥
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_20b753dca2fe5b6bd944650a827e7deb.setIcon(icon_3a46122c6adb2c02241c6830446b1dd6);
+            
+    
+            var marker_4bff5b8c26225857452f1755e6130cff = L.marker(
+                [36.1148731, 128.1834381],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_368b0cbcb5cf4f79dbf07d5afed3450e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4bff5b8c26225857452f1755e6130cff.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 김천율곡
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4bff5b8c26225857452f1755e6130cff.setIcon(icon_368b0cbcb5cf4f79dbf07d5afed3450e);
+            
+    
+            var marker_0e2710125263b41dcdb93b9305ecf6fb = L.marker(
+                [37.6322083, 126.7072887],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_f6f697467d6503e2cb9a413b6ea4b07a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0e2710125263b41dcdb93b9305ecf6fb.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 김포한강
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e2710125263b41dcdb93b9305ecf6fb.setIcon(icon_f6f697467d6503e2cb9a413b6ea4b07a);
+            
+    
+            var marker_2a64d8098e4a4fc3b5ba5c79232ce5bb = L.marker(
+                [35.2421645, 128.8685765],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_70f661ca4c3faad78859c8f1c4d2dcc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2a64d8098e4a4fc3b5ba5c79232ce5bb.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 김해
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2a64d8098e4a4fc3b5ba5c79232ce5bb.setIcon(icon_70f661ca4c3faad78859c8f1c4d2dcc9);
+            
+    
+            var marker_a5a18bd88f5dcc17c62556ed3659a401 = L.marker(
+                [35.8699297, 128.5941984],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2a757eea388f7ebd78919c6da414c386 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a5a18bd88f5dcc17c62556ed3659a401.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 대구아카데미
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a5a18bd88f5dcc17c62556ed3659a401.setIcon(icon_2a757eea388f7ebd78919c6da414c386);
+            
+    
+            var marker_41395fa645f3a8eb8389a45030e905f6 = L.marker(
+                [35.8706025, 128.5954175],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b5063d2fd29ef0a0a18d071f9d73e943 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_41395fa645f3a8eb8389a45030e905f6.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 대구한일
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41395fa645f3a8eb8389a45030e905f6.setIcon(icon_b5063d2fd29ef0a0a18d071f9d73e943);
+            
+    
+            var marker_bf8daca4a2f2c329ddfe1c93371ad292 = L.marker(
+                [35.8667477, 128.5905926],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c9caf3e777232b99b64166fabccbb208 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_bf8daca4a2f2c329ddfe1c93371ad292.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 대구현대
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bf8daca4a2f2c329ddfe1c93371ad292.setIcon(icon_c9caf3e777232b99b64166fabccbb208);
+            
+    
+            var marker_48e9c3c7575f1b7abdc1fac04b38cf2c = L.marker(
+                [36.3210113, 127.4089633],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2b76af6f317c2192ab915f955737d45f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_48e9c3c7575f1b7abdc1fac04b38cf2c.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 대전
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_48e9c3c7575f1b7abdc1fac04b38cf2c.setIcon(icon_2b76af6f317c2192ab915f955737d45f);
+            
+    
+            var marker_1aec4707d60677c856d052d6048477ba = L.marker(
+                [36.3069371, 127.4580203],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_f41e2212c09425f7e216a0daf1be0b5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1aec4707d60677c856d052d6048477ba.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 대전가오
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1aec4707d60677c856d052d6048477ba.setIcon(icon_f41e2212c09425f7e216a0daf1be0b5b);
+            
+    
+            var marker_458ba586cc7d539df039a6f8b359d13b = L.marker(
+                [37.9058154, 127.0577269],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_75ee856c4b30891c6884e7968e04b949 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_458ba586cc7d539df039a6f8b359d13b.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 동두천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_458ba586cc7d539df039a6f8b359d13b.setIcon(icon_75ee856c4b30891c6884e7968e04b949);
+            
+    
+            var marker_27e9e98bcfad1bb4543d6322aad9e023 = L.marker(
+                [34.8025091, 126.419864],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_bc22e267419f9c5bca6832fb06b1313d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_27e9e98bcfad1bb4543d6322aad9e023.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 목포
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_27e9e98bcfad1bb4543d6322aad9e023.setIcon(icon_bc22e267419f9c5bca6832fb06b1313d);
+            
+    
+            var marker_02641cfda3877bc1d4c9c5e5337f3f70 = L.marker(
+                [37.3035201, 127.0074512],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_0f2e422f903018f3715d0de1bf1940e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_02641cfda3877bc1d4c9c5e5337f3f70.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 북수원
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_02641cfda3877bc1d4c9c5e5337f3f70.setIcon(icon_0f2e422f903018f3715d0de1bf1940e5);
+            
+    
+            var marker_84bade89a072d86e680d49af2123f267 = L.marker(
+                [36.778565, 126.4564615],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c1450687fd5feb5cf19f103fc080ce1f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_84bade89a072d86e680d49af2123f267.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 서산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_84bade89a072d86e680d49af2123f267.setIcon(icon_c1450687fd5feb5cf19f103fc080ce1f);
+            
+    
+            var marker_fc84d29149fc7ce578e7c21488a816a7 = L.marker(
+                [37.4313887, 127.129765],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_63ee91fb225023242eb811bd8ddf6637 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_fc84d29149fc7ce578e7c21488a816a7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 성남모란(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc84d29149fc7ce578e7c21488a816a7.setIcon(icon_63ee91fb225023242eb811bd8ddf6637);
+            
+    
+            var marker_a2a950978cf40c118e2176ad3c629f0f = L.marker(
+                [34.950761, 127.4863302],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_4b0274b05e2cf975c9c3daac73c750a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a2a950978cf40c118e2176ad3c629f0f.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 순천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a2a950978cf40c118e2176ad3c629f0f.setIcon(icon_4b0274b05e2cf975c9c3daac73c750a8);
+            
+    
+            var marker_a5f44f6fb88bace1d898d84c555dfc19 = L.marker(
+                [35.1890497, 129.0617733],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b18638526a10b948f5b6707980699ff0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a5f44f6fb88bace1d898d84c555dfc19.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 아시아드
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a5f44f6fb88bace1d898d84c555dfc19.setIcon(icon_b18638526a10b948f5b6707980699ff0);
+            
+    
+            var marker_2e2d487c6d9bbec2582261e250a4ffd4 = L.marker(
+                [36.5611336, 128.7493646],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_52a6e7f2fc2bebf99237ff118718b6c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2e2d487c6d9bbec2582261e250a4ffd4.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 안동
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e2d487c6d9bbec2582261e250a4ffd4.setIcon(icon_52a6e7f2fc2bebf99237ff118718b6c9);
+            
+    
+            var marker_95440860914d3e84792e8a0a7fb1c4a1 = L.marker(
+                [37.012173, 127.2572461],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_4ca86fe721e37ae248a08fc794a0d89a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_95440860914d3e84792e8a0a7fb1c4a1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 안성
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_95440860914d3e84792e8a0a7fb1c4a1.setIcon(icon_4ca86fe721e37ae248a08fc794a0d89a);
+            
+    
+            var marker_c34f8b55955d923a8de2d1d175863cf9 = L.marker(
+                [37.4130943, 127.1273267],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_d9d141f01d4e890de60c2683463cf31f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c34f8b55955d923a8de2d1d175863cf9.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 야탑
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c34f8b55955d923a8de2d1d175863cf9.setIcon(icon_d9d141f01d4e890de60c2683463cf31f);
+            
+    
+            var marker_8436580339bc27e0ef8eef17445ccff1 = L.marker(
+                [34.7487475, 127.6787549],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_90838ed3185f2503a48a7d2e7d74dff2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8436580339bc27e0ef8eef17445ccff1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 여수웅천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8436580339bc27e0ef8eef17445ccff1.setIcon(icon_90838ed3185f2503a48a7d2e7d74dff2);
+            
+    
+            var marker_35bc632e03de79785f1e60a35feaac34 = L.marker(
+                [37.529557, 126.9641567],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8265df3c9d0f9b6228bf0ff82b593d03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_35bc632e03de79785f1e60a35feaac34.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 용산아이파크몰
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_35bc632e03de79785f1e60a35feaac34.setIcon(icon_8265df3c9d0f9b6228bf0ff82b593d03);
+            
+    
+            var marker_1ef6ae41d3b3d494beb8ebba05071106 = L.marker(
+                [35.5419622, 129.3388291],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8235e69ccbfa35829204d8ac9ee0f92e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1ef6ae41d3b3d494beb8ebba05071106.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 울산삼산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1ef6ae41d3b3d494beb8ebba05071106.setIcon(icon_8235e69ccbfa35829204d8ac9ee0f92e);
+            
+    
+            var marker_b8ec8cafb79f0c28d7efe01421314208 = L.marker(
+                [37.3448435, 127.9308469],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_cd364e7b8da11d6d27167ead8b64f45b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b8ec8cafb79f0c28d7efe01421314208.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 원주(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b8ec8cafb79f0c28d7efe01421314208.setIcon(icon_cd364e7b8da11d6d27167ead8b64f45b);
+            
+    
+            var marker_2e7aca4c1b9814c740ff721d9cc7249b = L.marker(
+                [37.737932, 127.044042],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c1b14492a6f2a4586905f565a31f55eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2e7aca4c1b9814c740ff721d9cc7249b.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 의정부태흥
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e7aca4c1b9814c740ff721d9cc7249b.setIcon(icon_c1b14492a6f2a4586905f565a31f55eb);
+            
+    
+            var marker_c9deb2665b4d4ffd0b7bfe5cf5e0e5d8 = L.marker(
+                [38.0659821, 128.2481889],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c9a3b1421e73ccc928f0fb7efaf9bb88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c9deb2665b4d4ffd0b7bfe5cf5e0e5d8.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 인제
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c9deb2665b4d4ffd0b7bfe5cf5e0e5d8.setIcon(icon_c9a3b1421e73ccc928f0fb7efaf9bb88);
+            
+    
+            var marker_ec8fb34239244f5894f7afc6c1e741f5 = L.marker(
+                [37.4519298, 126.7018875],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_a7cefd14ff8009aee28c78a2998e1823 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ec8fb34239244f5894f7afc6c1e741f5.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 인천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec8fb34239244f5894f7afc6c1e741f5.setIcon(icon_a7cefd14ff8009aee28c78a2998e1823);
+            
+    
+            var marker_c7529a90cbae9ecf21f16a268603c5ca = L.marker(
+                [35.8069302, 127.1157352],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_a9fc5ef8ef787dd9a2c48328b448343c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c7529a90cbae9ecf21f16a268603c5ca.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 전주효자
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c7529a90cbae9ecf21f16a268603c5ca.setIcon(icon_a9fc5ef8ef787dd9a2c48328b448343c);
+            
+    
+            var marker_f033d72c7358b4b4267a13720886ad8f = L.marker(
+                [35.5698936, 126.8495508],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_7b637b4f62bf168b15f67b7ab81ab8e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f033d72c7358b4b4267a13720886ad8f.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 정읍
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f033d72c7358b4b4267a13720886ad8f.setIcon(icon_7b637b4f62bf168b15f67b7ab81ab8e0);
+            
+    
+            var marker_90a71ce1af593a82a22c5656ab0450ab = L.marker(
+                [33.5000943, 126.5273374],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2495e7cc35251d8f7ed9aa80ba0a63ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_90a71ce1af593a82a22c5656ab0450ab.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 제주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_90a71ce1af593a82a22c5656ab0450ab.setIcon(icon_2495e7cc35251d8f7ed9aa80ba0a63ac);
+            
+    
+            var marker_d0739656ed9158f6ed76f0c11466b3d1 = L.marker(
+                [37.1235345, 128.2218127],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_5d3548faaf1ef0a946de4635c1664aac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d0739656ed9158f6ed76f0c11466b3d1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 제천(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d0739656ed9158f6ed76f0c11466b3d1.setIcon(icon_5d3548faaf1ef0a946de4635c1664aac);
+            
+    
+            var marker_e07cbf1cc8a05277610e7fea2565e318 = L.marker(
+                [35.2393389, 128.6550116],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_18ed4ee01d95735e174adcb8a9025abb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_e07cbf1cc8a05277610e7fea2565e318.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 창원더시티
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e07cbf1cc8a05277610e7fea2565e318.setIcon(icon_18ed4ee01d95735e174adcb8a9025abb);
+            
+    
+            var marker_9aeced4d182af7eaf25ab1e3d814e30b = L.marker(
+                [36.8076958, 127.1483881],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_e0aadae7c567ea65f92299f0f73468a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9aeced4d182af7eaf25ab1e3d814e30b.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 천안
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9aeced4d182af7eaf25ab1e3d814e30b.setIcon(icon_e0aadae7c567ea65f92299f0f73468a7);
+            
+    
+            var marker_0748397f3ee1be060dbf18e914b1aaaf = L.marker(
+                [36.63498, 127.4869363],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8235dda02f0e6c0a1f57f6c8aab3ba03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0748397f3ee1be060dbf18e914b1aaaf.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 청주(서문)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0748397f3ee1be060dbf18e914b1aaaf.setIcon(icon_8235dda02f0e6c0a1f57f6c8aab3ba03);
+            
+    
+            var marker_ff7287acc9f4ed1fc84000c8529a5e2a = L.marker(
+                [36.666467, 127.493877],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_6ae5e5bedba0417f097e13412a95bfe2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ff7287acc9f4ed1fc84000c8529a5e2a.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 청주율량(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff7287acc9f4ed1fc84000c8529a5e2a.setIcon(icon_6ae5e5bedba0417f097e13412a95bfe2);
+            
+    
+            var marker_8e863b3e570d517d742a5916a3c0c8a5 = L.marker(
+                [36.9810155, 127.9278472],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_e958bf741a6a2b6bd3a888330f8e8a78 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8e863b3e570d517d742a5916a3c0c8a5.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 충주교현
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8e863b3e570d517d742a5916a3c0c8a5.setIcon(icon_e958bf741a6a2b6bd3a888330f8e8a78);
+            
+    
+            var marker_4488832d6f8a992723f4221af3dfb7cd = L.marker(
+                [37.3929839, 126.9622556],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b9d504d825edf76dd3347dbf98f0fb9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4488832d6f8a992723f4221af3dfb7cd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 평촌
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4488832d6f8a992723f4221af3dfb7cd.setIcon(icon_b9d504d825edf76dd3347dbf98f0fb9d);
+            
+    
+            var marker_4d2504a819647097a998d1b60031461f = L.marker(
+                [36.9908957, 127.0859127],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2fab493929abc7dd6ae727a701ecfbf0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4d2504a819647097a998d1b60031461f.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 평택
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4d2504a819647097a998d1b60031461f.setIcon(icon_2fab493929abc7dd6ae727a701ecfbf0);
+            
+    
+            var marker_b2d38e9ac49e9e3ac6c0c893a6a61e68 = L.marker(
+                [36.0127312, 129.348909],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_bab56ffb6c316a865ca360ec0ce8af4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b2d38e9ac49e9e3ac6c0c893a6a61e68.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 포항(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b2d38e9ac49e9e3ac6c0c893a6a61e68.setIcon(icon_bab56ffb6c316a865ca360ec0ce8af4f);
+            
+    
+            var marker_83a9ac42b62aee1d1dbca0b76b028184 = L.marker(
+                [37.5710359, 126.9912291],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_74163553e6c39e684475d4b4d0307c2d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_83a9ac42b62aee1d1dbca0b76b028184.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     CGV 피카디리1958
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_83a9ac42b62aee1d1dbca0b76b028184.setIcon(icon_74163553e6c39e684475d4b4d0307c2d);
+            
+    
+            var marker_b1248a218bba67b725d89d17b82d54ae = L.marker(
+                [37.6310316, 128.4524508],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_f8f6ecbd00ff709f8c0ad5b386f0d946 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b1248a218bba67b725d89d17b82d54ae.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     HAPPY700 평창시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b1248a218bba67b725d89d17b82d54ae.setIcon(icon_f8f6ecbd00ff709f8c0ad5b386f0d946);
+            
+    
+            var marker_eada52396262594f22d1f1457fda2229 = L.marker(
+                [37.200866, 128.85298],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_333dbc6c8fd9973cf986303305ec5d00 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_eada52396262594f22d1f1457fda2229.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     고한 시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eada52396262594f22d1f1457fda2229.setIcon(icon_333dbc6c8fd9973cf986303305ec5d00);
+            
+    
+            var marker_b4d4aefdc43532436dd80a7a19f4ad67 = L.marker(
+                [36.0959358, 127.4720341],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_41c06d8352b218f4d978eed9e316abe2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b4d4aefdc43532436dd80a7a19f4ad67.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     금산시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b4d4aefdc43532436dd80a7a19f4ad67.setIcon(icon_41c06d8352b218f4d978eed9e316abe2);
+            
+    
+            var marker_c10e084628f69b8c97e98954b4c9d1cf = L.marker(
+                [34.8316222, 127.8907772],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_d5d2358e777cd958f5ffd6b659d02835 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c10e084628f69b8c97e98954b4c9d1cf.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     남해보물섬시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c10e084628f69b8c97e98954b4c9d1cf.setIcon(icon_d5d2358e777cd958f5ffd6b659d02835);
+            
+    
+            var marker_cefdf9e243936135a90ce1cae882cae3 = L.marker(
+                [38.3328173, 128.3918557],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_55f40d6ea9c8534cb5ead5ab67e11739 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_cefdf9e243936135a90ce1cae882cae3.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     달홀영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cefdf9e243936135a90ce1cae882cae3.setIcon(icon_55f40d6ea9c8534cb5ead5ab67e11739);
+            
+    
+            var marker_25defbc74bc03172141c216b04a1f78e = L.marker(
+                [35.7291932, 128.2567423],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_472a5ed011110a9815b0cc09db402f84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_25defbc74bc03172141c216b04a1f78e.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     대가야시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_25defbc74bc03172141c216b04a1f78e.setIcon(icon_472a5ed011110a9815b0cc09db402f84);
+            
+    
+            var marker_b5f76fb2a6818e63837cd86eb653ab94 = L.marker(
+                [35.4072994, 127.3813846],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_4c9536e44ee33f3bc7bf1e830ed2129f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b5f76fb2a6818e63837cd86eb653ab94.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     도킹스페이스 남원
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b5f76fb2a6818e63837cd86eb653ab94.setIcon(icon_4c9536e44ee33f3bc7bf1e830ed2129f);
+            
+    
+            var marker_e4b196399d4ed6e9aba272d1a3cb25b7 = L.marker(
+                [35.4316666, 126.7025854],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_0e1613b11451a92eb18f7ecfb3981c71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_e4b196399d4ed6e9aba272d1a3cb25b7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     동리시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e4b196399d4ed6e9aba272d1a3cb25b7.setIcon(icon_0e1613b11451a92eb18f7ecfb3981c71);
+            
+    
+            var marker_f5c6fb52ed601120e4581069d453a227 = L.marker(
+                [35.834597, 128.733357],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_fb9f764fa524aa2b0c79e8bea6d311ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f5c6fb52ed601120e4581069d453a227.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 경산(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5c6fb52ed601120e4581069d453a227.setIcon(icon_fb9f764fa524aa2b0c79e8bea6d311ab);
+            
+    
+            var marker_bc5ec88bc981ac147b538d73c98502e1 = L.marker(
+                [35.8807995, 129.2181328],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_57200df8926e44739a5ad621469b1506 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_bc5ec88bc981ac147b538d73c98502e1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 경주황성
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bc5ec88bc981ac147b538d73c98502e1.setIcon(icon_57200df8926e44739a5ad621469b1506);
+            
+    
+            var marker_9cda9f06dc06a511a8921e648a3e6ce5 = L.marker(
+                [35.097994, 129.0361033],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_de7c2d39d2c084691784ded3929e5584 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9cda9f06dc06a511a8921e648a3e6ce5.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 광복
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9cda9f06dc06a511a8921e648a3e6ce5.setIcon(icon_de7c2d39d2c084691784ded3929e5584);
+            
+    
+            var marker_02092f5dc7b28e03689ac2d9d3f672ce = L.marker(
+                [37.4095673, 127.2612738],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8a13af59a4e7dddbbc136b5575c961d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_02092f5dc7b28e03689ac2d9d3f672ce.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 광주터미널(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_02092f5dc7b28e03689ac2d9d3f672ce.setIcon(icon_8a13af59a4e7dddbbc136b5575c961d3);
+            
+    
+            var marker_8fcdd98f03d361f0f88f7bf490055866 = L.marker(
+                [36.104256, 128.3849777],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_919f7640a57e4cb542cb3425b4fb9d8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8fcdd98f03d361f0f88f7bf490055866.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 구미공단
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8fcdd98f03d361f0f88f7bf490055866.setIcon(icon_919f7640a57e4cb542cb3425b4fb9d8f);
+            
+    
+            var marker_3375220e2d11a66d192a8efdb8462d26 = L.marker(
+                [35.2258188, 128.8835435],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_e8cd21d0ef7ac7b4dc4821e89ac04a3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_3375220e2d11a66d192a8efdb8462d26.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 김해부원
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3375220e2d11a66d192a8efdb8462d26.setIcon(icon_e8cd21d0ef7ac7b4dc4821e89ac04a3e);
+            
+    
+            var marker_023d7d7d5c2f67c75b490b6fc00bd3cb = L.marker(
+                [37.3308491, 127.948728],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_425b877c2f7e2b4392d0b1861082c637 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_023d7d7d5c2f67c75b490b6fc00bd3cb.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 남원주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_023d7d7d5c2f67c75b490b6fc00bd3cb.setIcon(icon_425b877c2f7e2b4392d0b1861082c637);
+            
+    
+            var marker_48c8decd0d4ebdb2526f733e62874dcd = L.marker(
+                [37.6551438, 127.0610785],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_71d29b17ec81c281ba8dcb0d3c0861ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_48c8decd0d4ebdb2526f733e62874dcd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 노원
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_48c8decd0d4ebdb2526f733e62874dcd.setIcon(icon_71d29b17ec81c281ba8dcb0d3c0861ec);
+            
+    
+            var marker_e1a20990bfa1bc28733aa53cbb6c02d2 = L.marker(
+                [35.098499, 129.0294779],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2d10bd99ca775985d3ab70fa56fd2b62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_e1a20990bfa1bc28733aa53cbb6c02d2.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 대영(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1a20990bfa1bc28733aa53cbb6c02d2.setIcon(icon_2d10bd99ca775985d3ab70fa56fd2b62);
+            
+    
+            var marker_4512e053ed2e9c4c6f8f9df9b239b60d = L.marker(
+                [35.8701653, 128.5966409],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_6ddd20a07c45748be27b603ca59f4a30 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4512e053ed2e9c4c6f8f9df9b239b60d.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 동성로
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4512e053ed2e9c4c6f8f9df9b239b60d.setIcon(icon_6ddd20a07c45748be27b603ca59f4a30);
+            
+    
+            var marker_4e81de8decc4fa1ba2ebdc65784b3f2c = L.marker(
+                [37.5223316, 129.1152175],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_06907e778787d41a4ae31c310459c6b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4e81de8decc4fa1ba2ebdc65784b3f2c.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 동해
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4e81de8decc4fa1ba2ebdc65784b3f2c.setIcon(icon_06907e778787d41a4ae31c310459c6b4);
+            
+    
+            var marker_dd9cfcdc745b811ef9338d5684307116 = L.marker(
+                [37.6615678, 126.7685865],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_0b4a7f8a4ef9193e96b4b4a9cea91e44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_dd9cfcdc745b811ef9338d5684307116.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 라페스타(일산)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dd9cfcdc745b811ef9338d5684307116.setIcon(icon_0b4a7f8a4ef9193e96b4b4a9cea91e44);
+            
+    
+            var marker_57b48cc37ff21b2eab7a7be4c32834e7 = L.marker(
+                [37.5028397, 126.7731885],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_03d31e278c1d6b7903a9108737558127 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_57b48cc37ff21b2eab7a7be4c32834e7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 부천(신중동역)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57b48cc37ff21b2eab7a7be4c32834e7.setIcon(icon_03d31e278c1d6b7903a9108737558127);
+            
+    
+            var marker_1fcf03b59ec266e6c4a3a64be5294d2b = L.marker(
+                [37.4896761, 126.722687],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_1e8c9723e5cf6d403f91401a3281a334 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1fcf03b59ec266e6c4a3a64be5294d2b.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 부평역사
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1fcf03b59ec266e6c4a3a64be5294d2b.setIcon(icon_1e8c9723e5cf6d403f91401a3281a334);
+            
+    
+            var marker_9bf0b3dce196ddb43b9d915a572f65ed = L.marker(
+                [36.4160722, 128.1543925],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_06705b2004ecf53db8cb683bb05ebc8d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9bf0b3dce196ddb43b9d915a572f65ed.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 상주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9bf0b3dce196ddb43b9d915a572f65ed.setIcon(icon_06705b2004ecf53db8cb683bb05ebc8d);
+            
+    
+            var marker_d72c090bb54f9bd318b17fd15de02804 = L.marker(
+                [36.7847349, 127.0158206],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_45121363690be46995161699ba9080de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d72c090bb54f9bd318b17fd15de02804.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 아산터미널
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d72c090bb54f9bd318b17fd15de02804.setIcon(icon_45121363690be46995161699ba9080de);
+            
+    
+            var marker_044456c64832bee264be66e46401cda9 = L.marker(
+                [37.3174295, 126.8473183],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_5550178590b02a42d0f2f671009ab4ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_044456c64832bee264be66e46401cda9.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 안산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_044456c64832bee264be66e46401cda9.setIcon(icon_5550178590b02a42d0f2f671009ab4ef);
+            
+    
+            var marker_c6f67d21c0f4345d6d32512abc90f5d9 = L.marker(
+                [37.4050396, 126.9200734],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_603bc0e7092fb1a9cc400ddfc0360f8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c6f67d21c0f4345d6d32512abc90f5d9.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 안양(안양역)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c6f67d21c0f4345d6d32512abc90f5d9.setIcon(icon_603bc0e7092fb1a9cc400ddfc0360f8c);
+            
+    
+            var marker_e2c03f19581a9d61b3226ee2affa6ec2 = L.marker(
+                [37.5159228, 126.9073727],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_7a3fbc71777ad06f68061e8bdbaf5836 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_e2c03f19581a9d61b3226ee2affa6ec2.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 영등포
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e2c03f19581a9d61b3226ee2affa6ec2.setIcon(icon_7a3fbc71777ad06f68061e8bdbaf5836);
+            
+    
+            var marker_f8a06a114ca5a773cbe7e08e3cb56659 = L.marker(
+                [37.2354155, 127.1883217],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_43e655829de15a60876fcb409e197ccf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f8a06a114ca5a773cbe7e08e3cb56659.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 용인역북
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8a06a114ca5a773cbe7e08e3cb56659.setIcon(icon_43e655829de15a60876fcb409e197ccf);
+            
+    
+            var marker_716707a0a605dcd92bcd705d1dbb6aa7 = L.marker(
+                [37.3337698, 127.931],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_58d7f3a9017725a6902fde3124ed82f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_716707a0a605dcd92bcd705d1dbb6aa7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 원주무실
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_716707a0a605dcd92bcd705d1dbb6aa7.setIcon(icon_58d7f3a9017725a6902fde3124ed82f5);
+            
+    
+            var marker_5dd87683555367304970fbbafa1b57c6 = L.marker(
+                [35.1801398, 128.1399],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_69149829cf4823b8f1c47ab14905c717 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5dd87683555367304970fbbafa1b57c6.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 진주혁신
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5dd87683555367304970fbbafa1b57c6.setIcon(icon_69149829cf4823b8f1c47ab14905c717);
+            
+    
+            var marker_7b0131343a81db8b429543c6663d845a = L.marker(
+                [37.8780416, 127.727709],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_aad4ec3c77ea3c411619a5052e3139ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7b0131343a81db8b429543c6663d845a.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 춘천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b0131343a81db8b429543c6663d845a.setIcon(icon_aad4ec3c77ea3c411619a5052e3139ef);
+            
+    
+            var marker_6c81e391bdc94234b1668bce01da20c4 = L.marker(
+                [35.1481013, 126.9146539],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b36a2c29ca30c91f406eb91cc1b82587 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_6c81e391bdc94234b1668bce01da20c4.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 충장로
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c81e391bdc94234b1668bce01da20c4.setIcon(icon_b36a2c29ca30c91f406eb91cc1b82587);
+            
+    
+            var marker_70105e20bb713b01c23936f92406f035 = L.marker(
+                [36.9617444, 127.8982075],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8cb4cf803acd46c81a35d8b8b2062e60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_70105e20bb713b01c23936f92406f035.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 충주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_70105e20bb713b01c23936f92406f035.setIcon(icon_8cb4cf803acd46c81a35d8b8b2062e60);
+            
+    
+            var marker_72af6a18f816ac265a8dc9d4e3ded6e7 = L.marker(
+                [34.8591527, 128.4302776],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_58f453ebfc4f07499b44aa8dd843ef7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_72af6a18f816ac265a8dc9d4e3ded6e7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 통영
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_72af6a18f816ac265a8dc9d4e3ded6e7.setIcon(icon_58f453ebfc4f07499b44aa8dd843ef7e);
+            
+    
+            var marker_12e2785bbaf849287f81b2ad92e74505 = L.marker(
+                [36.5664656, 128.6994711],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_9f41a9865031a4abd87da9654f139cab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_12e2785bbaf849287f81b2ad92e74505.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 프리미엄 안동
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_12e2785bbaf849287f81b2ad92e74505.setIcon(icon_9f41a9865031a4abd87da9654f139cab);
+            
+    
+            var marker_3d07029e7c90a021aa2324204c6e01d7 = L.marker(
+                [35.1928207, 128.082618],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c132bff3e5d662fa0c11decd20ebb380 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_3d07029e7c90a021aa2324204c6e01d7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     롯데시네마 프리미엄 진주(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d07029e7c90a021aa2324204c6e01d7.setIcon(icon_c132bff3e5d662fa0c11decd20ebb380);
+            
+    
+            var marker_4c4bab80d1c967b5c5fe915ae0263b94 = L.marker(
+                [34.9258718, 127.544355],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_1007db306b6bf3473142564e1417b210 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4c4bab80d1c967b5c5fe915ae0263b94.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     루프탑시네마 모다순천(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4c4bab80d1c967b5c5fe915ae0263b94.setIcon(icon_1007db306b6bf3473142564e1417b210);
+            
+    
+            var marker_68745eb3844f0418e5e944616733a1df = L.marker(
+                [35.7893734, 127.4234531],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_33168ad0db03aaa50aba15d2206e2cf7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_68745eb3844f0418e5e944616733a1df.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     마이골 작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_68745eb3844f0418e5e944616733a1df.setIcon(icon_33168ad0db03aaa50aba15d2206e2cf7);
+            
+    
+            var marker_9367ab769d72a5610b495df136fe6e1e = L.marker(
+                [36.4735591, 127.1388783],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_e75c63f60ebd3d1c538f1193ea5d6070 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9367ab769d72a5610b495df136fe6e1e.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 공주
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9367ab769d72a5610b495df136fe6e1e.setIcon(icon_e75c63f60ebd3d1c538f1193ea5d6070);
+            
+    
+            var marker_fbaf34f0ffde5c6f3cc3dc6c8a5ecd31 = L.marker(
+                [36.125236, 128.110761],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_a1afcaeeaa0a12ed02629cd6e1082361 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_fbaf34f0ffde5c6f3cc3dc6c8a5ecd31.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 김천
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fbaf34f0ffde5c6f3cc3dc6c8a5ecd31.setIcon(icon_a1afcaeeaa0a12ed02629cd6e1082361);
+            
+    
+            var marker_594f9fe5eacfc0e873080da8bce08091 = L.marker(
+                [36.3472792, 127.3880154],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_a7eb936dfb80b71830184976c7c7b2f7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_594f9fe5eacfc0e873080da8bce08091.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 대전
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_594f9fe5eacfc0e873080da8bce08091.setIcon(icon_a7eb936dfb80b71830184976c7c7b2f7);
+            
+    
+            var marker_9bd61e372bc05ced0c69047aa4ac99b4 = L.marker(
+                [36.5873111, 128.1902745],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_9ae1894f5ba613bba0ee390c41e0f5b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9bd61e372bc05ced0c69047aa4ac99b4.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 문경
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9bd61e372bc05ced0c69047aa4ac99b4.setIcon(icon_9ae1894f5ba613bba0ee390c41e0f5b4);
+            
+    
+            var marker_976b4403f453e078d1bdf68a55d40bd7 = L.marker(
+                [36.6079583, 127.2863161],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8e0d4ffab62dbfc2f612706621f9a5fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_976b4403f453e078d1bdf68a55d40bd7.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 세종(조치원)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_976b4403f453e078d1bdf68a55d40bd7.setIcon(icon_8e0d4ffab62dbfc2f612706621f9a5fc);
+            
+    
+            var marker_fb2bc69010cba8158607971794b2a173 = L.marker(
+                [38.1890859, 128.5859109],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3abdfddebc855d6850bb576e8bcbe32b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_fb2bc69010cba8158607971794b2a173.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 속초
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb2bc69010cba8158607971794b2a173.setIcon(icon_3abdfddebc855d6850bb576e8bcbe32b);
+            
+    
+            var marker_5d42ed5fe7b84a5966e3438a890c6ea4 = L.marker(
+                [37.2661683, 126.9998913],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_4ada96aed4142a698180f39b17f71816 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5d42ed5fe7b84a5966e3438a890c6ea4.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 수원AK플라자
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d42ed5fe7b84a5966e3438a890c6ea4.setIcon(icon_4ada96aed4142a698180f39b17f71816);
+            
+    
+            var marker_d31174d81be88fb28fec781add1d38df = L.marker(
+                [35.3382689, 129.0269331],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_6c26be10145b125e714c04d55c71c2a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d31174d81be88fb28fec781add1d38df.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 양산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d31174d81be88fb28fec781add1d38df.setIcon(icon_6c26be10145b125e714c04d55c71c2a7);
+            
+    
+            var marker_df1c560e4f4805991698ab11952f7abd = L.marker(
+                [35.3155316, 129.00046],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_2f84d17285bbe2540ea2e0d00b0f4761 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_df1c560e4f4805991698ab11952f7abd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 양산증산
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df1c560e4f4805991698ab11952f7abd.setIcon(icon_2f84d17285bbe2540ea2e0d00b0f4761);
+            
+    
+            var marker_b2e2d23490aff75cfeb937c70a59a0dd = L.marker(
+                [37.1352274, 128.2123617],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_476f8b6c5ba366c412d8f223525f8e33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b2e2d23490aff75cfeb937c70a59a0dd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 제천(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b2e2d23490aff75cfeb937c70a59a0dd.setIcon(icon_476f8b6c5ba366c412d8f223525f8e33);
+            
+    
+            var marker_ff7a3c928dd5194f9375f7abd8f5ed95 = L.marker(
+                [36.8323388, 127.1485305],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_ce047a34c48ed4bafe30553e77fb8854 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ff7a3c928dd5194f9375f7abd8f5ed95.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 천안
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff7a3c928dd5194f9375f7abd8f5ed95.setIcon(icon_ce047a34c48ed4bafe30553e77fb8854);
+            
+    
+            var marker_19fb59b0d21da9ca2ff0b6a210b79d39 = L.marker(
+                [37.7649174, 126.7747285],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_5b971795dea6c7d861b96317f1ef9961 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_19fb59b0d21da9ca2ff0b6a210b79d39.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 파주금촌
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19fb59b0d21da9ca2ff0b6a210b79d39.setIcon(icon_5b971795dea6c7d861b96317f1ef9961);
+            
+    
+            var marker_f9cbeefce31364a661d30dee3396ea7f = L.marker(
+                [36.0127312, 129.348909],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_cd104fc8433e49ba9cc3ab81dfb90232 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f9cbeefce31364a661d30dee3396ea7f.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     메가박스 포항
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9cbeefce31364a661d30dee3396ea7f.setIcon(icon_cd104fc8433e49ba9cc3ab81dfb90232);
+            
+    
+            var marker_3ced8bc44e71cbc009c23266c4add458 = L.marker(
+                [36.0022087, 127.662669],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_ebca737a1768acafe8891c1c993588f8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_3ced8bc44e71cbc009c23266c4add458.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     무주 산골 영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ced8bc44e71cbc009c23266c4add458.setIcon(icon_ebca737a1768acafe8891c1c993588f8);
+            
+    
+            var marker_01c263ac88b8080f5eecec0b3e581040 = L.marker(
+                [37.9082713, 127.0557799],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_eb6c96ca003860f5222684cdeb5da839 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_01c263ac88b8080f5eecec0b3e581040.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     문화극장
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_01c263ac88b8080f5eecec0b3e581040.setIcon(icon_eb6c96ca003860f5222684cdeb5da839);
+            
+    
+            var marker_2cbbf3dc4c9a02cefacef49f5cc4215e = L.marker(
+                [35.4992789, 128.7461838],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3217cc19050e2690b3f3e4617d6e8578 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2cbbf3dc4c9a02cefacef49f5cc4215e.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     밀양시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2cbbf3dc4c9a02cefacef49f5cc4215e.setIcon(icon_3217cc19050e2690b3f3e4617d6e8578);
+            
+    
+            var marker_a86d6bbc5b5c2e5fdf7cf865117da372 = L.marker(
+                [34.7510184, 127.0696822],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_5adc4586795963444ba622d234435c1e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a86d6bbc5b5c2e5fdf7cf865117da372.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     보성 작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a86d6bbc5b5c2e5fdf7cf865117da372.setIcon(icon_5adc4586795963444ba622d234435c1e);
+            
+    
+            var marker_73e9a1d6257f08d35da38297c794a9fa = L.marker(
+                [38.1062548, 127.7028112],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_fd408e64bc09fd023d19851588600d3f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_73e9a1d6257f08d35da38297c794a9fa.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     산천어시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73e9a1d6257f08d35da38297c794a9fa.setIcon(icon_fd408e64bc09fd023d19851588600d3f);
+            
+    
+            var marker_9592078c500456232ce6c63ae0173907 = L.marker(
+                [35.3428706, 127.9786543],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_60c2b9c46caff927e26a4d109bafd832 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9592078c500456232ce6c63ae0173907.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     산청군작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9592078c500456232ce6c63ae0173907.setIcon(icon_60c2b9c46caff927e26a4d109bafd832);
+            
+    
+            var marker_a9c5eb50c840085c094f4956ca465edd = L.marker(
+                [37.4399588, 129.1583494],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b78bccfec9773aada46aeb71deede5b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a9c5eb50c840085c094f4956ca465edd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     삼척 가람영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9c5eb50c840085c094f4956ca465edd.setIcon(icon_b78bccfec9773aada46aeb71deede5b7);
+            
+    
+            var marker_fc44575cfdc2a7c1847923b1de3f2f83 = L.marker(
+                [35.9179813, 128.2805581],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_1a7a1dae8b073e29b4291a3f6e0b2810 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_fc44575cfdc2a7c1847923b1de3f2f83.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     성주별고을시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc44575cfdc2a7c1847923b1de3f2f83.setIcon(icon_1a7a1dae8b073e29b4291a3f6e0b2810);
+            
+    
+            var marker_7b3d841f166d9856fef54e28afbda9b1 = L.marker(
+                [36.4991809, 127.7231267],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_0c3743564a14cb37a3cbf5402a57ada2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7b3d841f166d9856fef54e28afbda9b1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     씨네Q 보은
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b3d841f166d9856fef54e28afbda9b1.setIcon(icon_0c3743564a14cb37a3cbf5402a57ada2);
+            
+    
+            var marker_75dc0bdf4b31ab11c471e87633366d80 = L.marker(
+                [35.0692236, 127.7492958],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_370838ab0198e4f0d803b1e00a8533a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_75dc0bdf4b31ab11c471e87633366d80.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     씨네Q 알프스 하동(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_75dc0bdf4b31ab11c471e87633366d80.setIcon(icon_370838ab0198e4f0d803b1e00a8533a7);
+            
+    
+            var marker_f9fadf55bf07cf3adc92351fea826016 = L.marker(
+                [37.5697279, 126.9722881],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3f379adc6e103680dbfde01c1a6bc941 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f9fadf55bf07cf3adc92351fea826016.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     씨네큐브광화문(폐관)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9fadf55bf07cf3adc92351fea826016.setIcon(icon_3f379adc6e103680dbfde01c1a6bc941);
+            
+    
+            var marker_3324404dbe161f06a9eb9ff9efe7eb79 = L.marker(
+                [37.38041, 128.6228367],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_841cb032a069790e0a9ea6c915025ce7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_3324404dbe161f06a9eb9ff9efe7eb79.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     아리아리 정선시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3324404dbe161f06a9eb9ff9efe7eb79.setIcon(icon_841cb032a069790e0a9ea6c915025ce7);
+            
+    
+            var marker_29cd634d83c5c40fdd595e9f366bca32 = L.marker(
+                [38.1142416, 127.9528655],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_25b67632a9ac706bf55a951302248ee3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_29cd634d83c5c40fdd595e9f366bca32.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     양구 정중앙 시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_29cd634d83c5c40fdd595e9f366bca32.setIcon(icon_25b67632a9ac706bf55a951302248ee3);
+            
+    
+            var marker_8ece5dc901d02d9a3f3957880f239901 = L.marker(
+                [38.0916719, 128.6008288],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_d38e338ce72529d7e44f50df2e73bcda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8ece5dc901d02d9a3f3957880f239901.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     양양 작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8ece5dc901d02d9a3f3957880f239901.setIcon(icon_d38e338ce72529d7e44f50df2e73bcda);
+            
+    
+            var marker_9a439c5b12ed529fdba130e86c5b3a75 = L.marker(
+                [36.1775111, 127.8106475],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_82ce8d517ff95a46cbe76c6ff4c78549 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9a439c5b12ed529fdba130e86c5b3a75.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     영동레인보우영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9a439c5b12ed529fdba130e86c5b3a75.setIcon(icon_82ce8d517ff95a46cbe76c6ff4c78549);
+            
+    
+            var marker_5b61c3da7fed7ea48816cf5a2eac57dc = L.marker(
+                [37.2019082, 128.5107904],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_185c3266ffce7ac17380ac845a21aaae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5b61c3da7fed7ea48816cf5a2eac57dc.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     영월시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5b61c3da7fed7ea48816cf5a2eac57dc.setIcon(icon_185c3266ffce7ac17380ac845a21aaae);
+            
+    
+            var marker_5b80ee324ed9cf62e425af5f1286083e = L.marker(
+                [35.1711671, 129.1271917],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_ec5360567f884a2dfba91c5fa5587ff9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5b80ee324ed9cf62e425af5f1286083e.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     영화의 전당
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5b80ee324ed9cf62e425af5f1286083e.setIcon(icon_ec5360567f884a2dfba91c5fa5587ff9);
+            
+    
+            var marker_4daf23fb711c7a9aaff54021c0fcbb43 = L.marker(
+                [36.3040483, 127.5755506],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_fe99d302a8d273e1ee92b48b178bbbcd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4daf23fb711c7a9aaff54021c0fcbb43.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     옥천향수시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4daf23fb711c7a9aaff54021c0fcbb43.setIcon(icon_fe99d302a8d273e1ee92b48b178bbbcd);
+            
+    
+            var marker_5f2803345e9229cca8b93f8399b8f23e = L.marker(
+                [36.9930666, 129.4005861],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_29981e8528795e50c4f7992ed2320108 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5f2803345e9229cca8b93f8399b8f23e.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     울진작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5f2803345e9229cca8b93f8399b8f23e.setIcon(icon_29981e8528795e50c4f7992ed2320108);
+            
+    
+            var marker_2e4d36b57fdd0479bbf5587d4f0a2673 = L.marker(
+                [36.9930666, 129.4005861],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_9b92b6f7ffb8b5f18a2926f3c7d13112 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2e4d36b57fdd0479bbf5587d4f0a2673.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     의령 도깨비영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e4d36b57fdd0479bbf5587d4f0a2673.setIcon(icon_9b92b6f7ffb8b5f18a2926f3c7d13112);
+            
+    
+            var marker_a4f0c78ce6f4a02fdeb54eba0da344f8 = L.marker(
+                [36.348983, 128.6998894],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_cf9fbd23115e244f823f7054689bcefb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a4f0c78ce6f4a02fdeb54eba0da344f8.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     의성작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a4f0c78ce6f4a02fdeb54eba0da344f8.setIcon(icon_cf9fbd23115e244f823f7054689bcefb);
+            
+    
+            var marker_768c03dbebed69c02979bd05a3f3f8ea = L.marker(
+                [35.592442, 127.2667048],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_8bcd552827ccacc9d4e341565e5cba62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_768c03dbebed69c02979bd05a3f3f8ea.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     임실한마당 작은별영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_768c03dbebed69c02979bd05a3f3f8ea.setIcon(icon_8bcd552827ccacc9d4e341565e5cba62);
+            
+    
+            var marker_946cab497dd80370e95e1e5f354edcbf = L.marker(
+                [35.6236692, 127.5115168],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_efb6b1ba4bd823d16096f6d986e5c279 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_946cab497dd80370e95e1e5f354edcbf.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     장수한누리영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_946cab497dd80370e95e1e5f354edcbf.setIcon(icon_efb6b1ba4bd823d16096f6d986e5c279);
+            
+    
+            var marker_b3e53c5588b05bc4fadc0adb246deb87 = L.marker(
+                [34.6797396, 126.9049931],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_b5442021c71eb91ca3495d1dd1c086c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b3e53c5588b05bc4fadc0adb246deb87.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     정남진시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b3e53c5588b05bc4fadc0adb246deb87.setIcon(icon_b5442021c71eb91ca3495d1dd1c086c9);
+            
+    
+            var marker_545a6f00379eb8dacc24325c91286f68 = L.marker(
+                [34.4804737, 126.2706126],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_0af2d6e98a6c4b229e7af5a913a97637 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_545a6f00379eb8dacc24325c91286f68.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     진도아리랑 시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_545a6f00379eb8dacc24325c91286f68.setIcon(icon_0af2d6e98a6c4b229e7af5a913a97637);
+            
+    
+            var marker_c15157f173faae1a42e0aa7f9df5e474 = L.marker(
+                [35.4286784, 128.4330408],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_a59dc65ea514cc205014e778cb0c4553 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c15157f173faae1a42e0aa7f9df5e474.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     창녕군작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c15157f173faae1a42e0aa7f9df5e474.setIcon(icon_a59dc65ea514cc205014e778cb0c4553);
+            
+    
+            var marker_7befa569a50d4192ca44e329a881eed5 = L.marker(
+                [38.2658739, 127.1715173],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_35864fb1691c2ed064305303c16613b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7befa569a50d4192ca44e329a881eed5.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     철원작은영화관 뚜루
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7befa569a50d4192ca44e329a881eed5.setIcon(icon_35864fb1691c2ed064305303c16613b3);
+            
+    
+            var marker_1a3e05933f1b8b7c4b6558be4b5e5612 = L.marker(
+                [36.0515555, 128.43403],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_90387ae340195371af2c3c3f08a96c56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1a3e05933f1b8b7c4b6558be4b5e5612.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     칠곡호이영화관(씨네Q)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a3e05933f1b8b7c4b6558be4b5e5612.setIcon(icon_90387ae340195371af2c3c3f08a96c56);
+            
+    
+            var marker_50481f3bec4917f20241ad653f33153b = L.marker(
+                [37.1012896, 129.0086663],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_277ca81480a62997c55fcee810d24ceb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_50481f3bec4917f20241ad653f33153b.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     태백 작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50481f3bec4917f20241ad653f33153b.setIcon(icon_277ca81480a62997c55fcee810d24ceb);
+            
+    
+            var marker_0edd5ae50abdf98bc56b4e562abfcbbc = L.marker(
+                [36.7551346, 126.3111873],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_811a631748b67ffe4ffd820152a5557c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_0edd5ae50abdf98bc56b4e562abfcbbc.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     태안시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0edd5ae50abdf98bc56b4e562abfcbbc.setIcon(icon_811a631748b67ffe4ffd820152a5557c);
+            
+    
+            var marker_a5ed3c5b6f90d9b80903dc95790b38c3 = L.marker(
+                [38.0738101, 127.2848566],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_7a95f7f08b83ebc0cd367f6e2a6f3be5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a5ed3c5b6f90d9b80903dc95790b38c3.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     포천클라우드시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a5ed3c5b6f90d9b80903dc95790b38c3.setIcon(icon_7a95f7f08b83ebc0cd367f6e2a6f3be5);
+            
+    
+            var marker_af4efcc11d9ed00b4060691846647237 = L.marker(
+                [35.2734749, 128.3952412],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_fd631fcb6baa3f0c4f235f0ade569aa9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_af4efcc11d9ed00b4060691846647237.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     함안군작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_af4efcc11d9ed00b4060691846647237.setIcon(icon_fd631fcb6baa3f0c4f235f0ade569aa9);
+            
+    
+            var marker_d44e6d0e2aeb020a26fba2f81e8fb52d = L.marker(
+                [35.607727, 128.1394841],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3651aee669c99222bbd299f3d04dcb5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d44e6d0e2aeb020a26fba2f81e8fb52d.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     합천시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d44e6d0e2aeb020a26fba2f81e8fb52d.setIcon(icon_3651aee669c99222bbd299f3d04dcb5e);
+            
+    
+            var marker_599b49dc1af81445dc789e1456536aa1 = L.marker(
+                [37.6781835, 127.8729866],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_3e5c56c87ecb1fc95e07c6edab30b7cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_599b49dc1af81445dc789e1456536aa1.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     홍천시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_599b49dc1af81445dc789e1456536aa1.setIcon(icon_3e5c56c87ecb1fc95e07c6edab30b7cc);
+            
+    
+            var marker_31731d507919f63396d28149e668f8d3 = L.marker(
+                [37.1920334, 126.7627579],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_9db33c7bd21ae07bc078cee291bc2160 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_31731d507919f63396d28149e668f8d3.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     화성시 작은영화관
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_31731d507919f63396d28149e668f8d3.setIcon(icon_9db33c7bd21ae07bc078cee291bc2160);
+            
+    
+            var marker_b9d2843042c9232ff7512ab6be7279cd = L.marker(
+                [37.4906331, 127.9958514],
+                {
+}
+            ).addTo(marker_cluster_7af06d4f430ba4a103f66346bedd2faa);
+        
+    
+            var icon_c00fea85a8d6cf6960da48f88dd9938b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "film",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b9d2843042c9232ff7512ab6be7279cd.bindTooltip(
+                `<div style="font-size: 14px; font-weight: bold;">
+                     횡성시네마
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b9d2843042c9232ff7512ab6be7279cd.setIcon(icon_c00fea85a8d6cf6960da48f88dd9938b);
+            
+    
+            marker_cluster_7af06d4f430ba4a103f66346bedd2faa.addTo(map_a901cbd4da31a5a7c9e69f22e2d66eed);
+        
+</script>
+</html>
